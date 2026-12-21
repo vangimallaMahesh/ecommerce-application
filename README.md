@@ -2,7 +2,7 @@
 
 This is the **application repository**. It contains a Java 17 / Spring Boot application, its Dockerfile, a Jenkins CI/CD pipeline, and Kubernetes manifests. The Jenkins pipeline tests and scans the application, publishes a commit-tagged Docker image, then updates the Kubernetes Deployment YAML in this repository. Argo CD watches that YAML and can synchronize the change to Kubernetes.
 
-![Uploading supplied-architecture.png…]()
+![Supplied architecture](../ecommerce-infrastructure/docs/supplied-architecture.png)
 
 
 
