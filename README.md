@@ -2,6 +2,9 @@
 
 This is the **application repository**. It contains a Java 17 / Spring Boot application, its Dockerfile, a Jenkins CI/CD pipeline, and Kubernetes manifests. The Jenkins pipeline tests and scans the application, publishes a commit-tagged Docker image, then updates the Kubernetes Deployment YAML in this repository. Argo CD watches that YAML and can synchronize the change to Kubernetes.
 
+![Uploading image.png…]()
+
+
 The separate `ecommerce-infrastructure` repository uses Terraform to create demo AWS infrastructure. Its Jenkinsfile does not update this application's YAML.
 
 ## Application delivery flow
